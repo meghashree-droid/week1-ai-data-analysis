@@ -1,0 +1,50 @@
+AI DATA ANALYSIS REPORT
+==================================================
+
+Project: AI Data Analysis & Visualization
+
+Dataset Shape: (20640, 14)
+
+Columns:
+- longitude
+- latitude
+- housing_median_age
+- total_rooms
+- total_bedrooms
+- population
+- households
+- median_income
+- median_house_value
+- ocean_proximity_<1H OCEAN
+- ocean_proximity_INLAND
+- ocean_proximity_ISLAND
+- ocean_proximity_NEAR BAY
+- ocean_proximity_NEAR OCEAN
+
+
+Summary Statistics:
+          longitude      latitude  housing_median_age   total_rooms  total_bedrooms    population    households  median_income  median_house_value
+count  20640.000000  20640.000000        20640.000000  20640.000000    20640.000000  20640.000000  20640.000000   20640.000000        20640.000000
+mean    -119.569704     35.631861           28.639486   2635.763081      537.870553   1425.476744    499.539680       3.870671       206855.816909
+std        2.003532      2.135952           12.585558   2181.615252      419.266592   1132.462122    382.329753       1.899822       115395.615874
+min     -124.350000     32.540000            1.000000      2.000000        1.000000      3.000000      1.000000       0.499900        14999.000000
+25%     -121.800000     33.930000           18.000000   1447.750000      297.000000    787.000000    280.000000       2.563400       119600.000000
+50%     -118.490000     34.260000           29.000000   2127.000000      438.000000   1166.000000    409.000000       3.534800       179700.000000
+75%     -118.010000     37.710000           37.000000   3148.000000      643.250000   1725.000000    605.000000       4.743250       264725.000000
+max     -114.310000     41.950000           52.000000  39320.000000     6445.000000  35682.000000   6082.000000      15.000100       500001.000000
+
+
+==================================================
+
+Key Observations
+
+• Missing values in the 'total_bedrooms' column were successfully handled using the mean value.
+• The dataset contains 20,640 records and 14 processed columns after preprocessing.
+• Categorical values in the 'ocean_proximity' column were converted into numerical format using One-Hot Encoding.
+• Multiple visualizations were generated to understand the distribution and relationships between different features.
+
+==================================================
+
+Conclusion
+
+The California Housing dataset was successfully cleaned, preprocessed, analyzed, and visualized. The generated statistical summary and charts provide useful insights into housing prices and other important features of the dataset.
